@@ -51,11 +51,14 @@
 
 * User Testing of Prototype
 * Evaluation of Results
-* Stand up in class about the current progress </td> <td>lol</td> <td rowspan=2>Week 11</td> 
-</tr> 
+* Stand up in class about the current progress </td> <td>
 
+* Improvement from first prototype</td> <td rowspan=2>Week 11</td> 
+</tr> 
 <tr> 
-<td>Build</td> 
+<td>
+
+* What has been changed</td> 
 </tr> 
 <tr> 
 <td rowspan=2>Final</td> <td colspan=2>
