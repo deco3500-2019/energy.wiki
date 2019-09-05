@@ -12,8 +12,8 @@
 <tr> 
 <td rowspan=2>Design Thinking</td> <td colspan=2>
 
-* Conduct thorough research and brainstorm implementable ideas
-* Submit Concept Proposal 
+*  Conduct thorough research and brainstorm implementable ideas
+*  Submit Concept Proposal 
 </td> <td>Week 7</td>
 </tr> 
 
@@ -28,30 +28,42 @@
 <tr> 
 <td rowspan=5>Build</td> <td colspan=2>
 
-* User Testing of Prototype Experience
+* User Testing of Prototype
 * Evaluation of Results
 * Stand up in class about the current progress 
-</td> <td>Week 10</td>
+</td> <td>Week 9</td>
 </tr> 
 
 <tr> 
-<td rowspan=2>Based on feedback, the concept may be refined</td> <td>Hello</td> <td rowspan=2>Week 11</td> 
+<td rowspan=2>Concept refinement according to the feedback </td> <td>
+
+* User Experience</td> <td rowspan=2>Week 10</td> 
 </tr> 
 
 <tr> 
-<td>hello2</td> 
+<td>
+
+* Prototype</td> 
 </tr> 
 
 <tr> 
-<td rowspan=2>Iteration & Evaluation (Week 11 & 12) </td> <td>lol</td> <td rowspan=2>Week 12</td> 
+<td rowspan=2>
+
+* User Testing of Prototype
+* Evaluation of Results
+* Stand up in class about the current progress </td> <td>lol</td> <td rowspan=2>Week 11</td> 
 </tr> 
 
 <tr> 
 <td>Build</td> 
 </tr> 
 <tr> 
-<td>Final</td> <td colspan=2>Final Prototype (Week 13)</td> <td>Week 13</td>
+<td rowspan=2>Final</td> <td colspan=2>
+
+* Final User Testing and Adjustments
+* Final Proof of Concept</td> <td>Week 12</td>
 </tr> 
+<tr><td colspan=2>Final Demonstration (Showcase or in class)</td> <td>Week 13</td></tr>
 </table>
 
 ## Team
