@@ -53,7 +53,7 @@
 * Evaluation of Results
 * Stand up in class about the current progress </td> <td>
 
-* User Experience</td> <td rowspan=2>Week 11</td> 
+* What has been improved</td> <td rowspan=2>Week 11</td> 
 </tr> 
 <tr> 
 <td>
