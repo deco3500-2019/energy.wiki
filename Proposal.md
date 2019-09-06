@@ -119,7 +119,7 @@ Team Energy is made up of four young ladies.
 
 ### Kolby
 
-Kolby is a third year Bachelor of Information Technology student, majoring in User Experience Design. She aspires to enhance her coding and user interface skills. She is experienced in Adobe Illustrator, Photoshop, InDesign and Premiere Pro and will contribute to these needs in the project along with her team. Although she is only fluent in HTML and CSS, she hopes that the project enables her to improve her front end skills. Although she is creative with new ideas, she is hesitant in voicing out her ideas and own opinion. In Social Mobile Computing, she aims to achieve an experience that she can take away and implement in her future career. Clear communication is the key to a good team and ideas should be run by each member. 
+Kolby is a third year Bachelor of Information Technology student, majoring in User Experience Design. She aspires to enhance her coding and user interface skills. She is experienced in Adobe Illustrator, Photoshop, InDesign as well as Premiere Pro and will contribute to these needs in the project along with her team. Although she is only fluent in HTML and CSS, she hopes that the project enables her to improve her front end skills. Although she is creative with new ideas, she is hesitant in voicing out her ideas and own opinion. In Social Mobile Computing, she aims to achieve an experience that she can take away and implement in her future career. Clear communication is the key to a good team and ideas should be run by each member. 
 
 ### Rebecca
 
