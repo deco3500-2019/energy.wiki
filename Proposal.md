@@ -1,8 +1,8 @@
 ## Introduction
 
-## Domain/Problem Space
+## Domain & Problem Space
 
-## Design Opportunity/Concept
+## Design Opportunity & Concept
 
 ## Plan of Work
 
@@ -83,11 +83,11 @@ Throughout the course, our team will actively document all phases and progress o
 <td colspan=2>Final Demonstration (Showcase or in class)</td> </tr>
 </table>
 
-###Design Thinking
+### Design Thinking
 
 This phase consists of three parts: being empathetic with users and their thinking, defining the problem space and conceptualizing innovative solutions. Design thinking is a strategy development that can be applied to different services and process’ that need improvement. Articles, academic papers related to the domain and the breakdown of existing solutions were looked into to better understand the current problem space. Through research, we are able to conceptualize innovative solutions that link them all together. The proposed concept was then based on the connection between existing ideas that were either a success or failure and a users needs. 
 
-###Build
+### Build
 
 Creating a proof of concept enables the team to consider the useability and identify certain aspects in early stages of prototyping (applicable to later stages as well). Within the build phase, we identify four stages: prototype, testing, evaluation and refining for future iterations. These four stages make up each iteration in order to produce the best results. Only two iterations are outlined and planned in the table above however there is a big possibility that the team, according to the user feedback, will reinforce additional iterations to improve the concept. The standard of change developed in each iteration impacts the next iteration and final outcome. 
 
@@ -101,7 +101,7 @@ The format of user testing should enable us as a team to sustain and gauge infor
 
 Observation studies provide us with an insight into a users actions and their interpretations of the product. As the tester, we must not lead the user through the whole experience as we will not gain substantial information to evaluate. Additionally, questionnaires and surveys will take place before observation studies in order to understand what a user wants. Depending on the type of prototype, a cognitive walkthrough that requires users to complete certain tasks is possible. 
 
-#####Evaluation & Refine
+##### Evaluation & Refine
 
 ### Finale
 
