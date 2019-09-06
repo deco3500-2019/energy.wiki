@@ -137,9 +137,8 @@ The final phase is the finale. Here, we aspire to finalise all the details in th
 
 ## Team
 
-Team Energy is made up of four young ladies. 
-
 ### Angeline
+Angeline is a third year Bachelor of Information Technology student , majoring in Software Information System. She is experienced in web-based programming and back end coding such as Java, PHP, .net and some design software tools such as Adobe Illustrator and photoshop. Although she is lack of confidence due to the unfamiliarity and inexperience with UX design , she is willing to learn and collaborate on growing the project with her existing skills and knowledge. She hopes to gain new techniques and improve her knowledge from the project that can be applied in the future. 
 
 ### Jessica
 I am a third year Bachelor of Information Technology student, majoring in User Experience Design. I have experience working with Adobe programs such as Illustrator, Photoshop, InDesign and Premiere Pro as well as front-end coding such as HTML and CSS. My key strengths lie within graphic design and UI/UX design, both of which have been developed over my university career. Whilst I am confident in my design skills, I lack experience with back-end programming languages such as Java. Through this project, I hope to gain more experience with programming and develop the necessary skills to be comfortable with programming. 
@@ -153,3 +152,27 @@ Kolby is a third year Bachelor of Information Technology student, majoring in Us
 Rebecca is a third year Bachelor of Information Technology student majoring in User Experience Design. She has experience in graphic design and prototyping, working with Adobe Illustrator and Photoshop, as well as some prototyping tools. Rebecca hopes that her previous experiences with projects will be helpful in her contributions to this project. Through Social and Mobile computing, she is excited about being able to investigate a topic she has never done so before and hopes to gain more insights from her studies.
 
 ## SCORE Analysis
+#### Strengths:
+Team Energy is experienced and knowledged with a variety of programming and software tools; allowing them to carry out the assigned tasks to produce a great outcome. Strong communication skills and positive attitudes create the team strength, as well as being able to work efficiently on different tasks up to high standards. Each member of our team contributes their fair share of the workload and fully understands the different responsibilities they need to fulfill. Additionally, the idea of the project concept is well designed with sufficient research around the domain space and user groups.
+
+#### Challenges:
+Current challenges that we will possibly face is the lack of leadership as there is no leader in the team. This may result in possible conflicts and an absence of directions that can prevent the team to work together effectively. Although the project concept was developed based on brainstorming and creativity, the feasibility of the concept may be an issue. Lack of experience is also another constraint in terms of project development. 
+ 
+#### Options:
+In terms of the opportunities that exist in the project E-Cubes, the new technology concept would help raise awareness about the importance of energy saving; eventually leading to a better environment and reduce energy costs. Nonetheless, there are definitely risks that exist within the opportunity. For example, as the concept leans towards new technology, users may not accept or be willing to change their daily routines. Additionally, even though energy saving reduces the overall natural air circulation, sickness is a potential factor from poor air quality. 
+
+#### Responses:
+The majority of the team expects both positive and negative responses from users. Although they are able to save money from using less energy, the user interface may impact their experience. In terms of business, implications can be identified in both opportunities and risks. Large businesses tend to spend a huge amount of money on energy consumption to keep their clients and employees however, the concept we propose will allow the reduction of costs as well as energy consumption.
+
+## References
+Jahn, M., Jentsch, M., Prause, C. R., Pramudianto, F., Al-Akkad, A., & Reiners, R. (2010). The Energy Aware Smart Home. 2010 5th International Conference on Future Information Technology (pp. 1-8). Busan: IEEE. Retrieved from https://ieeexplore.ieee.org/abstract/document/5482712 
+
+Kylili, A., & Fokaides, P. A. (2015). European smart cities: The role of zero energy buildings. Sustainable Cities and Society, 15, 86-95. Retrieved from https://doi.org/10.1016/j.scs.2014.12.003
+
+Lu, J., Sookoor, T., Srinivasan, V., Gao, G., Holben, B., Stankovic, J., . . . Whitehouse, K. (2010). The Smart Thermostat: Using Occupancy Sensors to Save Energy in Homes. SenSys, 3-5. Retrieved from http://sensys.acm.org/2010/Papers/p211-Lu.pdf
+
+McGee, C. (2013). Energy. Retrieved from YourHome: http://www.yourhome.gov.au/energy 
+ 
+Paetz, AG., Dütschke, E. & Fichtner, W. J Consum Policy (2012) 35: 23. https://doi.org/10.1007/s10603-011-9177-2
+
+Schultz, W., Estrada, M., Schmitt, J., Sokoloski, R., & Silva-Send, N. (2015). Using in-home displays to provide smart meter feedback about household electricity consumption: A randomized control trial comparing kilowatts, cost, and social norms. Energy, 80, 351-358. Retrieved from https://doi.org/10.1016/j.energy.2015.06.130
