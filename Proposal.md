@@ -103,6 +103,8 @@ Observation studies provide us with an insight into a users actions and their in
 
 ##### Evaluation & Refine
 
+In the evaluation stage, we identify the negative and positive aspects of the prototype. Here, we analyse the said features and overall idea of the concept from the users perspective. The required standard is compared to the results produced from the user testing which forms the evaluation. How we want the user to interact with the prototype is discussed here. Typically, the best method is to apply the concept of analytical evaluation. We take into consideration the users knowledge towards the domain/problem space (heuristic evaluation). In the refinement stage, we gather all data and information from users and look at it from an overall perspective. How can we improve the concept experience to connect with our target audience in a better aspect? Feedback is a crucial aspect during this stage and it is best to look at the feedback and visit the purpose of the whole concept. After this, it is possible to go through another iteration and repeat the process over again.
+
 ### Finale
 
 
