@@ -107,6 +107,7 @@ In the evaluation stage, we identify the negative and positive aspects of the pr
 
 ### Finale
 
+The final phase is the finale. Here, we aspire to finalise all the details in the prototype and the concept. The purpose of this stage is crucial as there may be steps or implementations that have been missed during the earlier phases. 
 
 ## Team
 
