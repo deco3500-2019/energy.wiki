@@ -1,6 +1,18 @@
 ## Introduction
+Our project, E-Cubes, is dedicated to raising awareness about the importance of energy saving as well as energy consumption within the home. It is designed to encourage people to take action in regards to energy consumption and to do so within a community. The project itself is split into three parts: a physical component, a mobile application and a digital aspect). Each part comprises of unique elements that cater to specific needs of the target group in relation to the domain. 
+
+By exploring this problem, it is hoped that higher regard is given to the excessive use of energy within the home and the magnitude of the issue is realised. It is understood that in order to compel people to take action, there needs to be a trigger that encourages an individual to take action. Through this project, a deeper understanding of the target audience will be gathered so that an appropriate method is discovered and implemented to effectively raise awareness about the importance of energy saving. 
+
+Additionally, the project places a large focus on community. Since the project is designed for families and/or homeowners, there is an opportunity to expand to a community base. This would allow for a greater exposure and thus a greater chance of raising awareness of the problem through social means. 
+
 
 ## Domain & Problem Space
+Our domain is energy consumption in the home. Over the years, there is no doubt that climate change and global warming have become one of the most prevalent challenges that we face. Yet, even though most of us are inherently aware of this, many choose to turn a blind eye. This rapid increase is largely due to population growth and global greenhouse gas emissions from fossil fuel use (McGee, 2013). Energy use in the home generates an average of over 7 tonnes of greenhouse gas emissions in Australian households (McGee, 2013). For housing, it is important to engage people and help them understand their consumption and relate it to the physical aspects of their life. Usage awareness alone has the potential to reduce consumption by 15% in private households (McGee, 2013).
+ 
+In terms of household energy use, heating and cooling make up 40% of use (McGee, 2013). This is quite a significant portion that can be significantly reduced by reducing energy use through good sustainable design and using renewable energy sources such as solar and wind.
+ 
+Our target audience is primarily families, home owners or anyone living within a home. Since the most energy consumption is prevalent within homes, homeowners have a high interest in reducing energy consumption since it is an important cost factor (Jahn, et al., 2010). 
+
 
 ## Design Opportunity & Concept
 The design opportunity that we have chosen to explore is a three part system that aims to provide a more efficient means of home cooling and raise awareness about each household’s energy consumption. The system consists of three components: a set of four cube blocks, an accompanying mobile application and a public tree installation. The cubes will form the basis of the main component; each cube emits cool/warm air in a similar fashion to air conditioning. When all four cubes are stacked together, the heating/cooling output will be stronger and the component will consume less energy. When the cubes are separated, the heating/cooling output weakens and the units will consume more energy. In designing this component, we wanted to motivate individuals in a household to work collectively towards reducing their total energy consumption. By regulating the heating/cooling output through the unity of the cubes, it is intended to facilitate more social interactions within a household by encouraging inhabitants to be within the same space. 
@@ -130,6 +142,8 @@ Team Energy is made up of four young ladies.
 ### Angeline
 
 ### Jessica
+I am a third year Bachelor of Information Technology student, majoring in User Experience Design. I have experience working with Adobe programs such as Illustrator, Photoshop, InDesign and Premiere Pro as well as front-end coding such as HTML and CSS. My key strengths lie within graphic design and UI/UX design, both of which have been developed over my university career. Whilst I am confident in my design skills, I lack experience with back-end programming languages such as Java. Through this project, I hope to gain more experience with programming and develop the necessary skills to be comfortable with programming. 
+
 
 ### Kolby
 
