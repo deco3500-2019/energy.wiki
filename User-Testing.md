@@ -12,7 +12,7 @@ Today we will be asking you some questions in regards to your knowledge of energ
 1. How do you use energy? E.g. what do you think you use the most energy on?
 1. What are your thoughts on being able to see your energy consumption and your neighbour’s energy consumption?
 
-INTRODUCE CONCEPT
+INTRODUCE CONCEPT<br>
 Concept is called E-Cubes. It is one system that consists of three components. These components are the physical set of four cubes, an accompanying mobile application and a digital tree. <br>
 CUBES: represents data through colours
 APP: represents data through statistics
