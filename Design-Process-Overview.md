@@ -53,7 +53,7 @@ Based on the results of the first user testing and the Week 9 standup, it was di
 
 We also removed the digital tree since it was not a major priority to the project and was no longer relevant after the community aspect was scrapped. Also, it was an aspect that overcomplicated the overall project and had no real direction. 
 
-(See the results of the first interviews here).
+(See the results of the first interviews [here](https://github.com/deco3500-2019/energy/wiki/Research)).
 
 Coming up to the Week 11 standup, the mobile application prototype was more or less complete to a standard that showed the intended aesthetics and functionality. As there was still the aspect of 'setting a goal', it was decided that the user would not be the one who decided how much energy they wanted/needed as this would possibly instantiate cheating (inputting a higher amount of energy needed). 
 
