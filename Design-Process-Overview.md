@@ -14,16 +14,21 @@ https://create.arduino.cc/editor/ksze99/10db10ce-6a73-4452-82e1-3a9f1c95cb35/pre
 
 If link does not work, login credentials are as below: </br>
 
-Email: kokakola99sze@gmail.com </br> Password: kobesze99 </br> File: IncrementedFullStrip </br>
+Email: kokakola99sze@gmail.com
+Password: kobesze99
+File: IncrementedFullStrip </br>
 
 **Adobe XD Application:**
 
-To create an experience for the user, the application was made through Adobe XD, with minimalistic design and simple functions. </br> https://xd.adobe.com/spec/578be04b-0679-46ff-4710-7a4a7df66d9e-21ba/ 
+To create an experience for the user, the application was made through Adobe XD, with minimalistic design and simple functions.
+
+https://xd.adobe.com/spec/578be04b-0679-46ff-4710-7a4a7df66d9e-21ba/ 
 
 **Accompanied Set Goal Application:**
 
 As Adobe XD does not support the 'set goals' function, this was done on another external website.
-</br> https://achieved-erigeron.glitch.me 
+
+https://achieved-erigeron.glitch.me 
 
 # Summary
 
