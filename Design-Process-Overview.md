@@ -1,4 +1,5 @@
 # Promotional Material
+![](![Poster](/DECO3500/Documentation & Demo/ConferencePoster.pdf))
 
 # Prototype
 
