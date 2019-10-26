@@ -89,7 +89,7 @@ Based on this, we decided to upgrade the cube from frosted to clear, and to a bi
 
 ## Final
 
-The final prototype consists of a mobile application and a physical cube. For the purposes of the showcase, we only prototyped one cube to show the main functionality, instead of the original four.  The cube consists of lights that reflect the amount of energy the user has used throughout the week. By using incrementation for the led strips, this enables the user to view their consumption at a simple glance from afar. Each cube consists of their own individual colour representation e.g water cube will be blue, electricity cube will be yellow. 
+The final prototype consists of a mobile application and a physical cube. For the purposes of the showcase, we only prototyped one cube to show the main functionality, instead of the original four.  Although the cube is big in size (30cm x 30cm), it was decided that the final cube would be approximately 20/25cm x 20/25cm. The cube consists of lights that reflect the amount of energy the user has used throughout the week. By using incrementation for the led strips, this enables the user to view their consumption at a simple glance from afar. Each cube consists of their own individual colour representation e.g water cube will be blue, electricity cube will be yellow. 
 
 # Image of tips and light photo + Tips with white paper covered
 
