@@ -45,7 +45,7 @@ There are four cubes in total, each representing a different aspect e.g. water, 
 
 The digital tree was envisioned to be placed near the entrance/exit of a townhouse. The idea was to have tenants see the tree grow (by lights/flowers) depending on the amount of energy saved. Similarly, each fruit on the tree represented a tenant and grows/withers depending on the energy usage. 
 
-<img src="cubes-tat.png">
+#images of hand drawn cubes together and sep
 
 ## Iteration
 
@@ -59,14 +59,13 @@ Coming up to the Week 11 standup, the mobile application prototype was more or l
 
 ### Mobile Application
 
-Mobile Application
 To prototype the mobile application we used Adobe XD. In terms of design, it was kept minimal so that users would be able to receive information efficiently and effectively without heavy aesthetics.
 
-(images)
+#(pink screens images)
 
 The first design was created using a pink colour palette. At this stage, we were still unsure of the specific layout of the application and instead focussed on the contents of the application.
 
-(images)
+#(blue screen images)
 
 The second design was changed to a blue colour palette as it seemed more appropriate for the project. Moreover, there is only one main point colour to maintain consistency in design. We also did some user testing in relation to data representation in which users were presented with different charts/graphs and picked their preferred data representation. The outcome was the circle graph which was incorporated into the final design. Some column graphs were used as well however these were deemed more appropriate when viewing an overall consumption over a period of time.
 
@@ -74,11 +73,11 @@ The second design was changed to a blue colour palette as it seemed more appropr
 
 We started off with a paper prototype of the cubes to determine a suitable size that would be comfortably visible to the user from a certain distance i.e. the user does not have to walk up to the cube to see the data. What we ended up with was an approximately 15cmx15cm cube. Tips relating to energy consumption can be viewed on the cube.
 
-(image)
+#(image of paper cube)
 
 After the Week 11 stand up, we were able to obtain a larger cube to prototype with. This was made from clear acrylic and only had three sides with a hole on one side. 
 
-image
+# image of clear empty cube
 
 The testing of the cube was limited to public spaces such as classrooms due to privacy issues in household environments (see testing plan). Nonetheless, users felt that they would have to seek out the cube within their home or approach the cube in order to know what their consumption is. This contradicts the interview feedback as well as research conducted. Since users originally don’t have the motivation to save energy, the cube would be forgotten in months, if not weeks due to its small size. 
 
@@ -90,11 +89,11 @@ Based on this, we decided to upgrade the cube from frosted to clear, and to a bi
 
 The final prototype consists of a mobile application and a physical cube. For the purposes of the showcase, we only prototyped one cube to show the main functionality, instead of the original four.  The cube consists of lights that reflect the amount of energy the user has used throughout the week. By using incrementation for the led strips, this enables the user to view their consumption at a simple glance from afar. Each cube consists of their own individual colour representation e.g water cube will be blue, electricity cube will be yellow. 
 
-image x2
+# Image of tips and light photo + Tips with white paper covered
 
 Since the concept of the cubes involves air conditioning/heating, thus a small hand fan was put inside the box. When the user stacks multiple boxes on top of the cube, the fan’s wind speed will go stronger. To show this, strands of tissues were placed in front of the hole to signify the power of the fan.
 
-image
+# image of the inside of the cube 
 
 Some limitations on the overall project was that the intended experience could not be fully manifested. Due to the nature of the prototype, some things had to be done in a Wizard of Oz style prototyping. This meant that whilst the main functionality and design could be seen, we couldn’t really predict the outcomes of whether or not the project would work in the long run. 
 
