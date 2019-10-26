@@ -45,8 +45,8 @@ There are four cubes in total, each representing a different aspect e.g. water, 
 
 The digital tree was envisioned to be placed near the entrance/exit of a townhouse. The idea was to have tenants see the tree grow (by lights/flowers) depending on the amount of energy saved. Similarly, each fruit on the tree represented a tenant and grows/withers depending on the energy usage. 
 
-[!CubeDrawings](/DECO3500/GitHubImages/cubes-sep.png)
-
+https://user-images.githubusercontent.com/41713556/67616256-00563a80-f81a-11e9-8737-87c3c8008c41.png
+https://user-images.githubusercontent.com/41713556/67616258-0b10cf80-f81a-11e9-92a3-0db12d6fd2be.png
 ## Initial Concept
 
 # Task Distribution
