@@ -8,19 +8,17 @@ Poster & Brochure
 
 Arduino was used to create the energy consumption effect. The Arduino was connected to a strip of lights, visually showing the user the amount of energy they had consumed so far. 
 
-LED Strip Incrementation Arduino: https://create.arduino.cc/editor/ksze99/10db10ce-6a73-4452-82e1-3a9f1c95cb35/preview 
+LED Strip Incrementation Arduino: 
+
+https://create.arduino.cc/editor/ksze99/10db10ce-6a73-4452-82e1-3a9f1c95cb35/preview 
 
 If link does not work, login credentials are as below: </br>
 
-Email: kokakola99sze@gmail.com </br>
-Password: kobesze99 </br>
-File: IncrementedFullStrip </br>
+Email: kokakola99sze@gmail.com </br> Password: kobesze99 </br> File: IncrementedFullStrip </br>
 
 **Adobe XD Application:**
 
-To create an experience for the user, the application was made through Adobe XD, with minimalistic design and simple functions. 
-
-</br> https://xd.adobe.com/spec/578be04b-0679-46ff-4710-7a4a7df66d9e-21ba/ 
+To create an experience for the user, the application was made through Adobe XD, with minimalistic design and simple functions. </br> https://xd.adobe.com/spec/578be04b-0679-46ff-4710-7a4a7df66d9e-21ba/ 
 
 **Accompanied Set Goal Application:**
 
