@@ -7,15 +7,15 @@ On the other hand, the physical component takes the form of a cube mimicking por
 While we hope to raise a deeper concern about the effects of excessive energy consumption, the main goal of the project is not to enforce a specific way of living but encourage people to want to take action; which is why we have chosen to only present tips to users as it is an unobtrusive way of delivering our message.
 
 # Feedback/Questions
-## Lorna 
+#### Lorna 
 
 * How can users contribute to the tips 
 * What would the final sizing of the cubes be?
 
-Daniel
+#### Daniel
 * What makes the cube the best representation for this data?
 * How can this be represented differently?
 
-Maddie
+#### Maddie
 * Final product embodies the course
 * Maddie is emotionally invested in the idea because it is relatable - she doesn't know how much she’s used until the bill arrives
