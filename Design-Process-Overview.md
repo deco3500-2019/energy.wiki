@@ -1,5 +1,5 @@
 # Promotional Material
-(![Poster](/DECO3500/Documentation & Demo/ConferencePoster.png)
+(![Poster](/DECO3500/GitHubImages/ConferencePoster.png)
 
 # Prototype
 
