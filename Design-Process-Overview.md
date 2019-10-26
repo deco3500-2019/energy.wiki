@@ -49,16 +49,13 @@ The digital tree was envisioned to be placed near the entrance/exit of a townhou
 
 ## Iteration
 
-First Iteration: still focus on community, got rid of tree (not vital in communicating anything, overcomplicated things)
-Second: changed target audience from community based to household relations, got rid of neighbours, (after week 9 standup + initial interview)
-
 Based on the results of the first user testing and the Week 9 standup, it was discovered that the community aspect held no interest to our users. The responses towards any form of interaction relating to the users’ neighbours was lukewarm and being able to see each other’s energy consumption (all anonymous) did not appeal to users. Consequently, we removed the community/neighbour aspect and decided to focus on the dynamics within a household. Additionally, we changed the target audience from homeowners and families to any household with more than one person (not necessarily people in families but people that are sharing a space) due to a lack of motivation in a normal household. There also seemed to be more competition and motivation in share houses/rental properties compared to family households. 
 
 We also removed the digital tree since it was not a major priority to the project and was no longer relevant after the community aspect was scrapped. Also, it was an aspect that overcomplicated the overall project and had no real direction. 
 
 (See the results of the first interviews here).
 
-Coming up to the Week 11 standup, the mobile application prototype was more or less complete to a standard that showed the intended aesthetics and functionality. 
+Coming up to the Week 11 standup, the mobile application prototype was more or less complete to a standard that showed the intended aesthetics and functionality. As there was still the aspect of 'setting a goal', it was decided that the user would not be the one who decided how much energy they wanted/needed as this would possibly instantiate cheating (inputting a higher amount of energy needed). 
 
 ### Mobile Application
 
@@ -108,12 +105,14 @@ Some limitations on the overall project was that the intended experience could n
 * Completed interview summary
 * Worked on Adobe XD prototype
 * Assisted with physical cube prototype
+
 ## Kolby Sze
 * Completed data representation survey
 * Assisted in user interviews
 * Built low fidelity prototype
 * Contributed to physical cube prototype  
-Rebecca Choeung
 
-Angeline Tan
+## Rebecca Choeung
+
+## Angeline Tan
 
