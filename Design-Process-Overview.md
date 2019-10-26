@@ -4,37 +4,42 @@ Poster & Brochure
 
 # Prototype
 
+***
+
 **Cube prototype:**
 
 Arduino was used to create the energy consumption effect. The Arduino was connected to a strip of lights, visually showing the user the amount of energy they had consumed so far. 
 
-LED Strip Incrementation Arduino editor
-https://create.arduino.cc/editor/ksze99/10db10ce-6a73-4452-82e1-3a9f1c95cb35/preview 
+LED Strip Incrementation Arduino: https://create.arduino.cc/editor/ksze99/10db10ce-6a73-4452-82e1-3a9f1c95cb35/preview 
 
-If link does not work, login credentials are as below:
+If link does not work, login credentials are as below: </br>
 
-Email: kokakola99sze@gmail.com
-Password: kobesze99
-File: IncrementedFullStrip
+Email: kokakola99sze@gmail.com </br>
+Password: kobesze99 </br>
+File: IncrementedFullStrip </br>
 
 **Adobe XD Application:**
 
 To create an experience for the user, the application was made through Adobe XD, with minimalistic design and simple functions. 
 
-https://xd.adobe.com/spec/578be04b-0679-46ff-4710-7a4a7df66d9e-21ba/ 
+</br> https://xd.adobe.com/spec/578be04b-0679-46ff-4710-7a4a7df66d9e-21ba/ 
 
 **Accompanied Set Goal Application:**
 
 As Adobe XD does not support the 'set goals' function, this was done on another external website.
-https://achieved-erigeron.glitch.me 
+</br> https://achieved-erigeron.glitch.me 
 
 # Summary
+
+***
 
 Rapid increase of greenhouse gas emissions and global warming continues to be a pressing issue in modern day. Domestic energy use contributes an average of over seven tonnes of greenhouse gas emissions in Australian households.
 
 This project focuses on raising awareness about the importance of energy saving as well as making people aware of their energy usage. It is understood that the presence of a trigger is required in order to compel a person to take action. Our research suggests that people are more likely to be motivated to act when presented with personalised and vivid information. This idea has been incorporated into the project application in which users are able to see their energy consumption within the home and set goals to achieve. 
 
 # Design Process
+
+***
 
 ## Initial Idea
 The initial idea embodied a mobile application and a physical cube. Whilst we were brainstorming, we came up with the idea of ‘aircon cubes’. In our initial research, we found that heating and cooling accounts for 40% of energy use in the home and thus decided to focus on this aspect.
@@ -98,6 +103,8 @@ Since the concept of the cubes involves air conditioning/heating, thus a small h
 Some limitations on the overall project was that the intended experience could not be fully manifested. Due to the nature of the prototype, some things had to be done in a Wizard of Oz style prototyping. This meant that whilst the main functionality and design could be seen, we couldn’t really predict the outcomes of whether or not the project would work in the long run. 
 
 # Task Distribution
+
+***
 
 ## Jessica Choeung
 * Completed user interviews
