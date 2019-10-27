@@ -111,9 +111,16 @@ Some limitations on the overall project was that the intended experience could n
 * Completed data representation survey
 * Assisted in user interviews
 * Built low fidelity prototype
-* Contributed to physical cube prototype  
+* Assisted with physical cube prototype  
 
 ## Rebecca Choeung
+* Created promotional materials
+* Worked on initial Adobe XD prototype
+* Assisted with physical cube prototype
+* Conducted user testing
 
 ## Angeline Tan
-
+* Worked on promotional materials
+* Conducted user interviews
+* Assisted with physical cube prototype
+* Worked on existing product research
