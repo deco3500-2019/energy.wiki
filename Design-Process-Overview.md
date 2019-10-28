@@ -1,6 +1,11 @@
 # Promotional Material
 
-Poster & Brochure
+## Poster 
+![final poster](https://user-images.githubusercontent.com/41980430/67652447-ab890000-f990-11e9-834a-e0ea0f5027af.png)
+
+## Brochure
+![brochure](https://user-images.githubusercontent.com/41980430/67652551-25b98480-f991-11e9-93b9-366263e5c643.png)
+![brochure2](https://user-images.githubusercontent.com/41980430/67652554-27834800-f991-11e9-85a8-24217c793892.png)
 
 # Prototype
 
