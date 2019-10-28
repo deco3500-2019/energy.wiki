@@ -122,7 +122,4 @@ Some limitations on the overall project was that the intended experience could n
 * Conducted user testing
 
 ## Angeline Tan
-* Worked on promotional materials
-* Conducted user interviews
-* Assisted with physical cube prototype
-* Worked on existing product research
+
