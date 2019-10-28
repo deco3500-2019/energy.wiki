@@ -12,5 +12,4 @@ Moving forward we will continue to refine our concept based on user interactions
 
 In this stand up meeting, the team described our progress to date with the concept and findings of user testing. The concept was further refined in consideration of the feedback received in the week 9 stand up. The overarching theme of community has been changed to ‘social connections within a household’. We have started prototyping the experiences that we hope to deliver; this includes being able to input and set goals on the mobile application as well as creating the physical cube. A testing plan was created for future using testing with the complete prototype.
 
-### Summary of Feedback
 
