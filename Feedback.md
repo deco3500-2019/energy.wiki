@@ -9,10 +9,15 @@ While we hope to raise a deeper concern about the effects of excessive energy co
 # Feedback
 
 Based on the feedback received on the final prototype, some points can be noted:
-Whilst users are able to receive daily tips related to energy saving, it could be interesting to let users contribute to the tips;
-The final sizing of the cubes should be specified (e.g. dimensions given);
-The project connects a mobile application with the physical cube and both have similar functions, though what makes the cube the best representation for all this data?;
-The idea behind the project is relatable as users do not know how much energy they have consumed until they see the bill.
+* Whilst users are able to receive daily tips related to energy saving, it could be interesting to let users contribute to the tips;
+* The final sizing of the cubes should be specified (e.g. dimensions given);
+* The project connects a mobile application with the physical cube and both have similar functions, though what makes the cube the best representation for all this data?;
+* The idea behind the project is relatable as users do not know how much energy they have consumed until they see the bill.
 
-These points bring up some interesting ideas that could possibly be explored in further iterations. In the design process, it was intended that users have personal control over the application to allow for more motivation, however this was limited to the dashboard and goals page in which users could move headings based on their own preference set their own goals based on a recommendation. Perhaps it would be interesting to explore a different perspective where users could personalise their own tips. 
+These points bring up some interesting ideas that could possibly be explored in further iterations. In the design process, it was intended that users have personal control over the application to allow for more motivation, however this was limited to the dashboard and goals page in which users could move headings based on their own preference and set their own goals based on a recommendation. Perhaps it would be interesting to explore a different perspective where users could personalise their own tips. This would add to the idea of motivation by a sense of control. 
 
+The ideal dimensions for the cube would be approximately 15cmx15cmx15cm. The final prototype dimensions were quite large (approximately 30cm x 30cm). Since the intention for the cube was to be unobtrusive yet still be comfortably visible to users within their own home, the sizing must meet a suitable median between small and large. 
+
+In terms of the interrelationship between the physical cube and the mobile application, it was decided that it would be ideal to bridge the gap between these two elements by connecting the application to a physical aspect in the user’s life. If users were able to link the data that they were receiving from the application to a physical aspect, it would enable them to be more conscientious of their energy consumption and in turn, would be motivated to take action which is essentially one of the project goals. 
+
+Additionally, a specific point that was brought up was that people may not be aware of their energy consumption until they receive the bill. This means that they do not know what they are spending the most on in terms of energy consumption e.g. water, heating/cooling, appliances etc. Consequently, it would be difficult to start actively conserving energy as the primary source is unknown. The project provides a possible solution to this in which the user’s data consumption over a period of time is shown. 
