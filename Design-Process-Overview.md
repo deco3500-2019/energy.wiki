@@ -65,11 +65,13 @@ Coming up to the Week 11 standup, the mobile application prototype was more or l
 
 To prototype the mobile application we used Adobe XD. In terms of design, it was kept minimal so that users would be able to receive information efficiently and effectively without heavy aesthetics.
 
-#(pink screens images)
+<img width="870" alt="Screen Shot 2019-10-28 at 11 41 29 am" src="https://user-images.githubusercontent.com/41953450/67646704-19c2c800-f97b-11e9-9f65-adf3f7d7b723.png">
 
 The first design was created using a pink colour palette. At this stage, we were still unsure of the specific layout of the application and instead focussed on the contents of the application.
 
-#(blue screen images)
+<img width="790" alt="Screen Shot 2019-10-28 at 11 40 59 am" src="https://user-images.githubusercontent.com/41953450/67646757-4c6cc080-f97b-11e9-8e1f-afe888dac937.png">
+<img width="669" alt="Screen Shot 2019-10-28 at 11 40 28 am" src="https://user-images.githubusercontent.com/41953450/67646761-4f67b100-f97b-11e9-8dd4-4b7ac07b8f96.png">
+<img width="440" alt="Screen Shot 2019-10-28 at 11 40 10 am" src="https://user-images.githubusercontent.com/41953450/67646764-51317480-f97b-11e9-8bea-0077e402f028.png">
 
 The second design was changed to a blue colour palette as it seemed more appropriate for the project. Moreover, there is only one main point colour to maintain consistency in design. We also did some user testing in relation to data representation in which users were presented with different charts/graphs and picked their preferred data representation. The outcome was the circle graph which was incorporated into the final design. Some column graphs were used as well however these were deemed more appropriate when viewing an overall consumption over a period of time.
 
@@ -77,11 +79,11 @@ The second design was changed to a blue colour palette as it seemed more appropr
 
 We started off with a paper prototype of the cubes to determine a suitable size that would be comfortably visible to the user from a certain distance i.e. the user does not have to walk up to the cube to see the data. What we ended up with was an approximately 15cmx15cm cube. Tips relating to energy consumption can be viewed on the cube.
 
-#(image of paper cube)
+![IMG_2250](https://user-images.githubusercontent.com/41953450/67646366-82a94080-f979-11e9-856b-06264b1afd9e.png)
 
 After the Week 11 stand up, we were able to obtain a larger cube to prototype with. This was made from clear acrylic and only had three sides with a hole on one side. 
 
-# image of clear empty cube
+![IMG_4175](https://user-images.githubusercontent.com/41953450/67646528-44f8e780-f97a-11e9-9c9b-3da3f4a0663e.png)
 
 The testing of the cube was limited to public spaces such as classrooms due to privacy issues in household environments (see testing plan). Nonetheless, users felt that they would have to seek out the cube within their home or approach the cube in order to know what their consumption is. This contradicts the interview feedback as well as research conducted. Since users originally don’t have the motivation to save energy, the cube would be forgotten in months, if not weeks due to its small size. 
 
@@ -93,11 +95,12 @@ Based on this, we decided to upgrade the cube from frosted to clear, and to a bi
 
 The final prototype consists of a mobile application and a physical cube. For the purposes of the showcase, we only prototyped one cube to show the main functionality, instead of the original four.  Although the cube is big in size (30cm x 30cm), it was decided that the final cube would be approximately 20/25cm x 20/25cm. The cube consists of lights that reflect the amount of energy the user has used throughout the week. By using incrementation for the led strips, this enables the user to view their consumption at a simple glance from afar. Each cube consists of their own individual colour representation e.g water cube will be blue, electricity cube will be yellow. 
 
-# Image of tips and light photo + Tips with white paper covered
+![IMG_6803](https://user-images.githubusercontent.com/41953450/67646856-aff6ee00-f97b-11e9-9269-62314f42b344.png)
+![IMG_8900](https://user-images.githubusercontent.com/41953450/67646869-ba18ec80-f97b-11e9-9ee2-3a1a728254ee.png)
 
 Since the concept of the cubes involves air conditioning/heating, thus a small hand fan was put inside the box. When the user stacks multiple boxes on top of the cube, the fan’s wind speed will go stronger. To show this, strands of tissues were placed in front of the hole to signify the power of the fan.
 
-# image of the inside of the cube 
+![IMG_1419](https://user-images.githubusercontent.com/41953450/67646688-0d3e6f80-f97b-11e9-9fba-ef03da4ce62e.png) 
 
 Some limitations on the overall project was that the intended experience could not be fully manifested. Due to the nature of the prototype, some things had to be done in a Wizard of Oz style prototyping. This meant that whilst the main functionality and design could be seen, we couldn’t really predict the outcomes of whether or not the project would work in the long run. 
 
@@ -122,4 +125,6 @@ Some limitations on the overall project was that the intended experience could n
 * Conducted user testing
 
 ## Angeline Tan
-
+* Worked product research
+* Conducted user interviews
+* Assisted with mobile application prototype
