@@ -89,7 +89,7 @@ The testing of the cube was limited to public spaces such as classrooms due to p
 
 Initially, the amount of energy consumed was to be represented by the colours glow - if the cube was a darker colour, it meant that over 80% of the total energy had been consumed. The downfall of this idea was that the user is not able to understand the exact amount of energy they had been consuming, which fails to deliver the message. 
 
-Based on this, we decided to upgrade the cube from frosted to clear, and to a bigger size, where tips and amount of consumption was easily visible. Additionally, the use of led strips linked to an arduino would contribute to both the colour of the cube as well as the energy consumption reader. 
+Based on this, we decided to upgrade the cube from frosted to clear, and to a bigger size, where tips and amount of consumption was easily visible. Additionally, the use of led strips linked to an Arduino would contribute to both the colour of the cube as well as the energy consumption reader. 
 
 ## Final
 
@@ -99,10 +99,13 @@ The final prototype consists of a mobile application and a physical cube. For th
 ![IMG_8900](https://user-images.githubusercontent.com/41953450/67646869-ba18ec80-f97b-11e9-9ee2-3a1a728254ee.png)
 
 Since the concept of the cubes involves air conditioning/heating, thus a small hand fan was put inside the box. When the user stacks multiple boxes on top of the cube, the fan’s wind speed will go stronger. To show this, strands of tissues were placed in front of the hole to signify the power of the fan.
+![IMG_2937](https://user-images.githubusercontent.com/41953450/67652116-500a4280-f98f-11e9-9eb7-cf2776a1070a.png)
 
 ![IMG_1419](https://user-images.githubusercontent.com/41953450/67646688-0d3e6f80-f97b-11e9-9fba-ef03da4ce62e.png) 
 
 Some limitations on the overall project was that the intended experience could not be fully manifested. Due to the nature of the prototype, some things had to be done in a Wizard of Oz style prototyping. This meant that whilst the main functionality and design could be seen, we couldn’t really predict the outcomes of whether or not the project would work in the long run. 
+
+A summary of the feedback received on the day of demonstration can be found [here](https://github.com/deco3500-2019/energy/wiki/Feedback).
 
 # Task Distribution
 
