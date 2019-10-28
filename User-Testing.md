@@ -1,9 +1,9 @@
 ## Initial User Testing (Round 1)
 
 ### Interview Plan
-GOAL: Deeper insight about the target audience and their understanding of energy consumption + feedback on concept
+#### GOAL: Deeper insight about the target audience and their understanding of energy consumption + feedback on concept
 
-TRANSCRIPT <br>
+#### TRANSCRIPT <br>
 Today we will be asking you some questions in regards to your knowledge of energy consumption, and present a concept for some feedback. 
 
 1. What is your understanding of energy consumption?
@@ -12,7 +12,7 @@ Today we will be asking you some questions in regards to your knowledge of energ
 1. How do you use energy? E.g. what do you think you use the most energy on?
 1. What are your thoughts on being able to see your energy consumption and your neighbour’s energy consumption?
 
-INTRODUCE CONCEPT<br>
+#### INTRODUCE CONCEPT<br>
 Concept is called E-Cubes. It is one system that consists of three components. These components are the physical set of four cubes, an accompanying mobile application and a digital tree. <br>
 CUBES: represents data through colours
 APP: represents data through statistics
