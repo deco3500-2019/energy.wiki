@@ -63,7 +63,7 @@ We also removed the digital tree since it was not a major priority to the projec
 
 (See the results of the first interviews [here](https://github.com/deco3500-2019/energy/wiki/Research)).
 
-Coming up to the Week 11 standup, the mobile application prototype was more or less complete to a standard that showed the intended aesthetics and functionality. As there was still the aspect of 'setting a goal', it was decided that the user would not be the one who decided how much energy they wanted/needed as this would possibly instantiate cheating (inputting a higher amount of energy needed). 
+Coming up to the [Week 11 standup](https://github.com/deco3500-2019/energy/wiki/Stand-Ups), the mobile application prototype was more or less complete to a standard that showed the intended aesthetics and functionality. As there was still the aspect of 'setting a goal', it was decided that the user would not be the one who decided how much energy they wanted/needed as this would possibly instantiate cheating (inputting a higher amount of energy needed). 
 
 ### Mobile Application
 
