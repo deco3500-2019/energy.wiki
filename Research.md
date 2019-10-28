@@ -1,4 +1,4 @@
-The following presents several papers and resources that provide insight on energy consumption within the home as well as existing projects/products that relate to the domain.
+The following presents several papers and resources that provide insight on energy consumption within the home.
 
 # Design
 “People are more motivated to act when presented with vivid and personalised information” (He & Greenberg, 2008). When information is presented in such a way that provides users with a choice, it increases the user’s sense of personal control. Consequently, their levels of motivation are also increased. This idea can be applied to the design of the mobile application. If users are able to set their own goals and personalise a dashboard screen to see information in a way that appeals to them, this would elicit a more motivated response. For example, in the dashboard screen of the mobile application, users can press and hold down a data rectangle and move them in any specific layout. They could make the important data to them bigger or delete ones that they do not care for. 
