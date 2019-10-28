@@ -1,7 +1,8 @@
 ## Initial User Testing (Round 1)
 
 ### Interview Plan
-#### GOAL: Deeper insight about the target audience and their understanding of energy consumption + feedback on concept
+#### GOAL:
+Deeper insight about the target audience and their understanding of energy consumption + feedback on concept
 
 #### TRANSCRIPT <br>
 Today we will be asking you some questions in regards to your knowledge of energy consumption, and present a concept for some feedback. 
